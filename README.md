@@ -8,8 +8,8 @@
 </p>
 
 Développeuse web, back et front, en alternance. Je fais évoluer des applications en production
-autant que j'en crée de nouvelles. Je me forme à [La Manu](https://lamanu.fr/), campus de
-Lacroix-Saint-Ouen.
+autant que j'en crée de nouvelles. Après un Bachelor obtenu en 2026, je prépare un Mastère Manager
+de projet Expert IT, Data & IA à [La Manu](https://lamanu.fr/), campus de Lacroix-Saint-Ouen.
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
